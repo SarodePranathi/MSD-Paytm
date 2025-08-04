@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(206, 248, 249);
+        }
+        #container{
+            margin-left:420px;
+            margin-top:230px;
+            width:44%;
+            display:flex;
+            flex-direction:column;
+            justify-content:space-evenly;
+            justify-content: center;
+            border-radius:15px;
+            padding:4px;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            background-color: white;
+        }
+        #container>.img{
+            display:flex;
+            justify-content:space-evenly;
+        }
+        .i>img{
+            width:50px;
+            height:50px;
+        }
+        .i>p{
+            font-size:15px; 
+        }
+        .img>.i:hover{
+           box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+           cursor:pointer;
+        }
+        .i{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items: center;
+            border-radius:10px;
+        }
+        .last{
+            display:flex;
+            width:98%;
+            justify-content:center;
+            align-items: center;
+            gap:10px;
+            background-color: rgb(147, 212, 238);
+            margin-left:4px;
+            margin-bottom:4px;
+            padding:2px;
+            border-radius:50px;
+            justify-content:space-evenly;
+        }
+        .last>img{
+            width:50px;
+            height:50px;
+            border-radius:50px;
+        }
+        #p{
+            font-weight:bold;
+            font-size:20px;
+        }
+        .last>button{
+            border:none;
+            background-color:rgb(147, 212, 238) ;
+            border:2px solid white;
+            border-radius:20px;
+            color:white;
+            padding:10px;
+        }
+        .last>button:hover{
+            cursor:pointer;
+        }
+
+    </style>
+<body>
+    <div id="container">
+        <div id="p">Recharges</div>
+        <br><br><br>
+        <div class="img">
+            <div class="i">
+                <img src="download.png" alt="Mobile Recharge">
+                <p>Mobile Recharge</p>
+            </div>
+            <div class="i">
+                <img src="download.jpeg" alt="FASTag Recharge">
+                <p>FASTag Recharge</p>
+            </div>
+            <div class="i">
+                <img src="images.jpeg" alt="DTH Recharge">
+                <p>DTH Recharge</p>
+            </div>
+            <div class="i">
+                <img src="download (1).png" alt="View All Products">
+                <p>View All Products</p>
+            </div>
+        </div>
+        <br><br><br>
+        <div class="last">
+            <img src="cash.jpg" alt="cash back">
+            <p>Do MOBILE RECHARGE and Win $20 cash back. promo:take it all</p>
+            <button>Recharge Now</button>
+        </div>
+    </div>
+</body>
+</html>
